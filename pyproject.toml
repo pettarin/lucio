@@ -7,7 +7,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "lucio"
-version = "0.0.9"
+version = "1.0.0"
 description = "Render Markdown templates by executing embedded shell or code blocks"
 authors = [
     {name = "Alberto Pettarin", email = "alberto@albertopettarin.it"}
@@ -20,10 +20,16 @@ requires-python = ">=3.13"
 license = "GPL-3.0-or-later"
 license-files = ["LICENSE"]
 classifiers = [
-    "Development Status :: 3 - Alpha",
+    "Development Status :: 5 - Production/Stable",
+    "Environment :: Console",
     "Intended Audience :: Developers",
+    # "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)", --- superseded by "license"
+    "Operating System :: OS Indepedent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Programming Language :: Python :: 3.15",
+    "Programming Language :: Python :: 3.16",
     "Topic :: Documentation",
     "Topic :: Software Development :: Documentation",
     "Topic :: Text Processing :: Markup :: Markdown",

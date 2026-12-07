@@ -25,7 +25,7 @@ You should be able to run:
 
 ```bash
 lucio --version
-lucio, version 0.0.9
+lucio, version 1.0.0
 ```
 
 (dropping the `(lucio_dev) $` prefix in the examples from now on).
