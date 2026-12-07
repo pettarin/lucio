@@ -75,7 +75,3 @@ Thumbs.db
 CLAUDE.md
 PLAN*.md
 
-# graft
-.ignore
-.mcp.json
-/graft/
