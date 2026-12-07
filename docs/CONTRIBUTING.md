@@ -1,9 +1,5 @@
 # Contributing
 
-**Code contributions are not currently being accepted,
-as the Python API is not stable yet (version < 1.0.0).**
-(This message will be removed as soon as version 1.0.0 is published.)
-
 All the spaces of the project are governed by the
 [Code of Conduct](https://github.com/pettarin/lucio/blob/main/docs/CODE_OF_CONDUCT.md).
 
