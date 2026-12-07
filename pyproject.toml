@@ -24,7 +24,7 @@ classifiers = [
     "Environment :: Console",
     "Intended Audience :: Developers",
     # "License :: OSI Approved :: GNU General Public License v3 or later (GPLv3+)", --- superseded by "license"
-    "Operating System :: OS Indepedent",
+    "Operating System :: OS Independent",
     "Programming Language :: Python :: 3",
     "Programming Language :: Python :: 3.13",
     "Programming Language :: Python :: 3.14",
