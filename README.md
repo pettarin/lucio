@@ -108,7 +108,7 @@ You should be able to run:
 
 ```bash
 lucio --version
-lucio, version 1.0.0
+lucio, version 1.0.1
 ```
 
 (dropping the `(lucio_env) $` prefix in the examples from now on).
