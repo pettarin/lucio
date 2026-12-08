@@ -1,0 +1,69 @@
+name: Report a defect (bug)
+description: File a report for a defect.
+title: "[Defect]: "
+labels: ["bug", "defect", "triage"]
+projects: []
+assignees: []
+type: bug
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to fill out this defect report!
+  - type: textarea
+    id: symptoms
+    attributes:
+      label: Symptoms
+      description: Describe what went wrong, along with the steps to reproduce it.
+      placeholder: I did this and that, and this problem happened.
+      value: I did this and that, and this problem happened.
+    validations:
+      required: true
+  - type: textarea
+    id: expectations
+    attributes:
+      label: Expected Behavior
+      description: Describe what you expected to happen instead.
+      placeholder: I expected this to happen instead.
+      value: I expected this to happen instead.
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Version
+      description: What version of lucio are you using? (Run `lucio --version` to know.)
+      placeholder: "'1.0.0', 'devel', 'latest', 'main', '<git commit hash>', etc."
+    validations:
+      required: true
+  - type: input
+    id: os
+    attributes:
+      label: Operating System
+      description: What operating systems are you seeing the problem on?
+      placeholder: "'Not specific', 'Ubuntu 26.04', 'Debian trixie', 'Windows 11', 'macOS 27', etc."
+    validations:
+      required: true
+  - type: dropdown
+    id: pythonversions
+    attributes:
+      label: What version of Python are you seeing the problem on? Select one or more options.
+      multiple: true
+      options:
+        - Python 3.16
+        - Python 3.15
+        - Python 3.14
+        - Python 3.13
+        - (any)
+        - (other)
+      default: 3
+    validations:
+      required: true
+  - type: checkboxes
+    id: agreetococ
+    attributes:
+      label: Code Of Conduct
+      description: By submitting this report, you agree to follow the [Code of Conduct of lucio](https://github.com/pettarin/lucio?tab=coc-ov-file).
+      options:
+        - label: I agree to follow the Code of Conduct of lucio
+          required: true
